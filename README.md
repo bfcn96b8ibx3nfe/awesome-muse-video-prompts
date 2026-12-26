@@ -34,7 +34,7 @@ Muse Video is Muse Video for stylized motion and atmosphere.
 
 - **140** prompts in this collection
 - **7** Category
-- Last updated: 2026-12-25
+- Last updated: 2026-12-26
 - apimart.ai/model/muse-video
 
 ## Browse by Category
